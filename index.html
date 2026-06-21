@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Rick And Morty - Consumindo API</title>
+</head>
+<body>
+    <header>
+        <img src="https://infinity-rick-morty.vercel.app/assets/mini-logo-4bbf8188.png" alt="Logo Rick And Morty">
+    </header>
+    <main>
+        <img src="https://infinity-rick-morty.vercel.app/assets/logo-6c2053db.png" alt="Logo Rick And Morty">
+        <section id="filtros" class="filtros">
+            <form id="formulario">
+                <input type="text" id="nome" name="nome" placeholder="Filter by name...">
+                <select name="especie" id="especie">
+                    <option value="" selected>Espécie</option>
+                    <option value="animal">Animal</option>
+                    <option value="alien">Alien</option>
+                    <option value="doenca">Doença</option>
+                    <option value="desconhecido">Desconhecido</option>
+                    <option value="humano">Humano</option>
+                    <option value="humanoide">Humanoide</option>
+                    <option value="mitologico">Mitologico</option>
+                    <option value="pbh">PoopyButtHole</option>
+                    <option value="robo">Robo</option>
+                </select>
+
+                <select name="genero" id="genero">
+                    <option value="" selected>Gênero</option>
+                    <option value="fem">Feminino</option>
+                    <option value="mas">Masculino</option>
+                    <option value="semGenero">Sem Gênero</option>
+                    <option value="desconhecido">Desconhecido</option>
+                </select>
+
+                <select name="status" id="status">
+                    <option value="" selected>Status</option>
+                    <option value="alive">Vivo</option>
+                    <option value="dead">Morto</option>
+                    <option value="unknown">Desconhecido</option>
+                </select>
+            </form>
+        </section>
+        <section id="resultado" class="resultado">
+            <div class="card"></div>
+            </div>
+        </section>
+        <section id="botoes" class="botoes">
+            <button id="ante">Anterior</button>
+            <p id="numPagina" class="numPagina">1</p>
+            <button id="prox">Próxima</button>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
